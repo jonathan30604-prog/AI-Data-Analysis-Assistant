@@ -1,0 +1,18 @@
+# 虛擬環境（太大了，不需要上傳）
+venv/
+
+# API Key（絕對不能上傳！）
+.env
+
+# ChromaDB 向量資料庫（可以重新建立）
+chroma_db/
+
+# Python 暫存檔
+__pycache__/
+*.pyc
+
+# 圖表輸出
+output_chart.png
+
+# PDF 測試檔（個人文件）
+*.pdf

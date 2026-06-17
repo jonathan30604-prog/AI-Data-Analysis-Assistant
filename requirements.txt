@@ -1,0 +1,8 @@
+openai
+pandas
+matplotlib
+streamlit
+python-dotenv
+chromadb
+pypdf
+sentence-transformers
